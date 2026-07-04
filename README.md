@@ -71,7 +71,8 @@ http://localhost:3000
 
 ## 📷 Preview
 
-(Add screenshots here later.)
+<img width="1920" height="1080" alt="Screenshot 2026-07-05 000835" src="https://github.com/user-attachments/assets/c4ddf7b4-ce55-4ce5-8674-89a736c5911f" />
+
 
 ## 👨‍💻 Author
 
